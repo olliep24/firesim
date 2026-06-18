@@ -1,6 +1,6 @@
 # firesim
 
-A real-time 3D fire and smoke simulator running entirely on the GPU, written in Rust with [wgpu](https://github.com/gfx-rs/wgpu). Compiles to native desktop and WebAssembly.
+A real-time 3D fire and smoke simulator running entirely on the GPU, written in Rust with [wgpu](https://github.com/gfx-rs/wgpu). Compiles to native desktop and WebAssembly. As shown on the [wgpu showcase](https://wgpu.rs/)!
 
 ![firesim demo](assets/firesim.gif)
 ## Overview
